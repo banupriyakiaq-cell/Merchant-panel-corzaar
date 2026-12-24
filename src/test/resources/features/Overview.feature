@@ -26,3 +26,9 @@ Feature: verify the overview module
       | Last 30 days | UI/UX Design       | UX-0912 · UI/UX Design       | Paid             |
       | Last 90 days | Python Programming | PY-0403 · Python Programming | Pending payment  |
       | Year to date | Digital Marketing  | DM-0621 · Digital Marketing  | Failed / expired |
+
+  Scenario: Graph validation
+    Given user click the Graphical icon previouse period
+    When user click the day link
+    And user click the week link
+    And user click the month link

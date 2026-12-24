@@ -3,7 +3,9 @@ package Pages;
 import java.security.PrivateKey;
 import java.util.List;
 
+import org.apache.velocity.app.event.ReferenceInsertionEventHandler.referenceInsertExecutor;
 import org.openqa.selenium.By;
+import org.openqa.selenium.ElementClickInterceptedException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 
@@ -37,8 +39,13 @@ public class CourseStudiopage {
 	private By cancelbutton	=By.xpath("//*[text()='Cancel']");
 	private By cancelicon= By.xpath("(//*[@class='inline-flex size-[18px] shrink-0 items-center justify-center leading-none [&>svg]:size-full'])[26]");
 	private By editicon= By.xpath("(//*[@class='inline-flex size-[18px] shrink-0 items-center justify-center leading-none [&>svg]:size-full'])[6]");
-	private By Deleteicon = By.xpath("(//*[@class='inline-flex size-[18px] shrink-0 items-center justify-center leading-none [&>svg]:size-full'])[9]");
+	private By TopicsDeleteicon = By.xpath("( //*[contains(@class,'inline-flex items-center justify-center gap-2 rounded-sm text-xs font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-55 cursor-pointer bg-destructive')])[3]");
 	private By validationmessages =By.xpath("//*[contains(@class,'text-red-600')]");
+	private By couredeleteicon =By.xpath(" (//*[@title='Delete Course'])[1]");
+	private By confirmDeletepopup = By.xpath("//*[text()='Delete']");
+	private By confirmCancelbuttton = By.xpath("//*[text()='Cancel']");
+	private By confirmcancelicon = By.xpath("//*[@fill='currentColor']");
+	private By deletetostermessage = By.xpath("//*[@class='Toastify__toast Toastify__toast-theme--light Toastify__toast--success Toastify__toast--close-on-click']");
 	public CourseStudiopage(WebDriver driver) {
 		this.utils = new Elementutils(driver);
 		this.driver = driver;
@@ -91,8 +98,44 @@ public class CourseStudiopage {
 	public void  Entermoduletopic(String ModuleTopics) {
 		utils.sendKeys(moduletopic , ModuleTopics);
 	}
-	public void clickdeleteicon() {
-		utils.click(Deleteicon);
+  	public void clicktopicdeleteicon() {
+		utils.click(TopicsDeleteicon);
+	}
+	public void entertitletwo(String Module2Title) {
+		utils.sendKeys(moduletwotitle, Module2Title);
+	}
+	public void enterdurationtwo(String Module2Duration) {
+		utils.sendKeys(moduledurationtwo, Module2Duration);
+	}
+	public void entertopictwo(String Module2topic) {
+		utils.sendKeys(moduletopictwo, Module2topic);
+	}
+	public void clickcancelbutton() {
+		utils.click(cancelbutton);
+	}
+	public void clickcancelicon() {
+		utils.click(cancelicon);
+	}
+	public void clikediticon() {
+		utils.click(editicon);
+	}
+	public void enteramount(String amount) {
+		utils.sendKeys(AmountField,amount);
+		}
+	public void clickCoursedeleteicon() {
+		utils.click(couredeleteicon);
+	}
+	public void clickpopupdeletebutton() {
+		utils.click(confirmDeletepopup);
+	}
+	public void clickpopupcancelbutton() {
+		utils.click(confirmCancelbuttton);
+	}
+	public void clickpopupcancelicon() {
+		utils.click(confirmcancelicon);
+	}
+	public boolean isdeletetosatermessagedisplated() {
+		return utils.isDisplayed(deletetostermessage);
 	}
 	
 }

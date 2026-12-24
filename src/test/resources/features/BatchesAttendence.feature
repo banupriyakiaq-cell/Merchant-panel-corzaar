@@ -1,9 +1,9 @@
-Feature: verify the merchant panel
+	Feature: verify the merchant panel
 
   Scenario Outline: verify the Batches & Attendance Module
-    Given user is on the Batches&Attendance Module page
+    Given user is on the Dashboard page
     When user click the Batches&Attendance link
-    And user click the create cohort batch button the window should be open
+    And user click the create cohort batch button the window should be visible
     And user select the courses details in dropdown option
     And user enter the courseCoordinator "<Coordinator>" details
     And user enter the date in "<WeeklyShedule>"
@@ -11,7 +11,7 @@ Feature: verify the merchant panel
     And user enter the enddate "<EndDate>"
     And user alcate the seat capacity "<Seat>"
     And user enter the classroom Link "<Link>"
-    And user click the generatesession Button
+    And user click the button generatesession 
     And verify the popup window validation "<Result>"
     And user click cancel button the window should be closed
     And user click the cancel icon the window should be closed

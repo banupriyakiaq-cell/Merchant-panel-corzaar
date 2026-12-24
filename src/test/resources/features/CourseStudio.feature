@@ -20,6 +20,7 @@ Feature: Course Studio Module
     And user enter the description "<Module 1 Description>"
     And user enter the modules two details in "<Module2Title>"
     And user enter the duration two "<Module2Duration>"
+    And user enter the topic "<Module2topic>"
     And user enter the description two  "<Module2Description>"
     And user click the publish course button
     And user verify the "<Result>" in new course programm
@@ -31,8 +32,8 @@ Feature: Course Studio Module
     Then user clcik the Delete icon and click confirm Delete button
 
     Examples:
-      | CourseTitle | Amount | Duration | NotesField        | Module1Title | Module1Duration | Description | ModuleTopics | Module1Description | Module2Title | Module2Duration | Module2Description | Result  |
-      |             |        |          |                   |              |                 |             |              |                    |              |                 |                    |         |
-      | #$#$#$#     |        | hgth     |                   | $%$%$        | &*&*            | $%$%&**     | (*(&         | 6576               | U***(        | *(*&*)          | &*&(&(             | invalid |
-      | Java        | -098   | 3MONTH   | Covered all topic | Fountaion1   | 3 week          | Welcome     | java         | Covered loop       | Javascript   | 1 month         | coveres data       | invalid |
-      | Java        | 8999   | 3MONTH   | Covered all topic | Fountaion1   | 3 week          | Welcome     | java         | Covered loop       | Javascript   | 1 month         | coveres data       | valid   |
+      | CourseTitle | Amount | Duration | NotesField        | Module1Title | Module1Duration | Description | ModuleTopics | Module1Description | Module2Title | Module2Duration | Module2topic | Module2Description | Result  |
+      |             |        |          |                   |              |                 |             |              |                    |              |                 |              |                    |         |
+      | #$#$#$#     |        | hgth     |                   | $%$%$        | &*&*            | $%$%&**     | (*(&         | 6576               | U***(        | *(*&*)          | @#$#$        | &*&(&(             | invalid |
+      | Java        | -098   | 3MONTH   | Covered all topic | Fountaion1   | 3 week          | Welcome     | java         | Covered loop       | Javascript   | 1 month         | data         | coveres data       | invalid |
+      | Java        | 8999   | 3MONTH   | Covered all topic | Fountaion1   | 3 week          | Welcome     | java         | Covered loop       | Javascript   | 1 month         | data         | coveres data       | valid   |

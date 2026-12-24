@@ -85,7 +85,7 @@ public class Loginpage {
 	}
 
 	public void clickOtpfieldsubmitbutton() {
-		utils.jsClick(OtpFieldSubmitButton);
+		utils.click(OtpFieldSubmitButton);
 	}
 
 	public boolean isloginsuccessfullyDisplayed() {
@@ -100,7 +100,7 @@ public class Loginpage {
 		utils.sendKeys(NameField, FullName);
 		utils.click(SubmitButton);
 		utils.sendKeys(otpField, otp);
-		utils.jsClick(OtpFieldSubmitButton);
+		utils.click(OtpFieldSubmitButton);
 
 		return new Loginpage(driver);
 
