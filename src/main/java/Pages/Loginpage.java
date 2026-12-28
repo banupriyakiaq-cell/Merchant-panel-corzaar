@@ -11,6 +11,8 @@ public class Loginpage {
 
 	private Elementutils utils;
 	private WebDriver driver;
+	private static long lastOtpRequestTime =0 ;
+	
 
 	private By LoginPageTitle = By.xpath(
 
@@ -92,12 +94,17 @@ public class Loginpage {
 		return utils.isDisplayed(Loginsuccessfully);
 	}
 
-	public Loginpage doLogin(String Mobilenumber, String FullName, String otp) {
+	public Loginpage doLogin(String Mobilenumber, String FullName, String otp) throws InterruptedException {
 		utils.click(Signin);
 		utils.click(merchantModule);
 		utils.clear(MobileField);
 		utils.sendKeys(MobileField, Mobilenumber);
 		utils.sendKeys(NameField, FullName);
+		//check OTP rate limit 
+		long elapsed = System.currentTimeMillis()-lastOtpRequestTime;
+		if(lastOtpRequestTime !=0 && elapsed <60000) {
+			Thread.sleep(60000);
+		}
 		utils.click(SubmitButton);
 		utils.sendKeys(otpField, otp);
 		utils.click(OtpFieldSubmitButton);

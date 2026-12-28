@@ -69,6 +69,7 @@ public void user_is_on_otp_page_and_enter_valid(String Mobilenumber, String Full
 @Given("user click on submit button")
 public void user_click_on_submit_button() throws InterruptedException {
 	page.ClickSubmitButton();
+	Thread.sleep(60000);
 
 }
 

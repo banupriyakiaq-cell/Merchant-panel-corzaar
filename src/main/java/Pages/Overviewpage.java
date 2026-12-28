@@ -31,5 +31,8 @@ public class Overviewpage {
 	public void clickrefresh() {
 		utils.click(refreshicon);
 	}
+	public void clickExportbutton() {
+		utils.click(ExportButton);
+	}
 	
 }

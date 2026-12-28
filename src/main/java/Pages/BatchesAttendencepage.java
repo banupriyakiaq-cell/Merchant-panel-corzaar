@@ -1,6 +1,7 @@
 package Pages;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.ElementClickInterceptedException;
 import org.openqa.selenium.WebDriver;
 
 import Utilities.Elementutils;
@@ -16,7 +17,7 @@ public class BatchesAttendencepage {
 	private By coursedropdown = By.xpath("//*[@name='course']");
 	private By coordinatorfield = By.xpath("//*[@placeholder='Enter Coordinator']");
 	private By weeklyfield = By.xpath("//*[@placeholder='Select Days']");
-	private By  batchNamefield =By.xpath("//*[@placeholder='Enter Batch Name']");
+	private By batchNamefield =By.xpath("//*[@placeholder='Enter Batch Name']");
 	private By startdate = By.xpath("//*[@name='startDate']");
 	private By enddate = By.xpath("//*[@name='EndDate']");
 	private By seatcapacity = By.xpath("//*[@name='seatCapacity']");
@@ -42,6 +43,69 @@ public class BatchesAttendencepage {
 	public BatchesAttendencepage(WebDriver driver) {
 		this.utils = new Elementutils(driver);
 		this.driver = driver;
+	}
+	public void clickbatchattendencelink() {
+		utils.click(BatchesAttendaence);
+	}
+	public boolean ispagetitledisplayed() {
+		return utils.isDisplayed(pagetitle);
+	}
+	public void clickcohortbatchbutton() {
+		utils.click(createbutton);
+	}
+	public void selectcourseoption(String UIUXdropdown) {
+		utils.selectByVisibleText(coursedropdown, UIUXdropdown);
+		}
+	public void entercoordinador(String Coordinator) {
+		utils.sendKeys(coordinatorfield, Coordinator);
+	}
+	public void enterweeklydays(String WeeklyShedule) {
+		utils.sendKeys(weeklyfield, WeeklyShedule);
+	}
+	public void enterBatchname(String BatchName) {
+		utils.sendKeys(batchNamefield, BatchName);
+	}
+	public void enterstartdate(String StartDate) {
+		utils.sendKeys(startdate, StartDate);
+	}
+	public void enterenddate(String EndDate) {
+		utils.sendKeys(enddate, EndDate);
+	}
+	public void enterseatdetails(String Seat) {
+		utils.sendKeys(seatcapacity, Seat);
+	}
+	public void enterlink(String Link) {
+		utils.sendKeys(linkfield, Link);
+	}
+	public void clickgenerateSession() {
+		utils.click(generatebutton);
+	}
+	public void clickcancelbutton() {
+		utils.click(cancelbutton);
+	}
+	public void  clickcancelicon() {
+		utils.click(cancelicon);
+	}
+	public void clickroastermatrixbutton() {
+		utils.click(roastermatrixbutton);
+	}
+	public void entername(String Searchname) {
+		utils.sendKeys(namefield, Searchname);
+	}
+	public void selectstudentdropdown(String AttendenceRecord) {
+		utils.sendKeys(studentsdropdown, AttendenceRecord);
+	}
+	public void enterattendancestartdate(String startdate) {
+		utils.sendKeys(fromdate, startdate);
+	}
+	public void enterattendenceenddate(String enddate) {
+		utils.sendKeys(Todate, enddate);
+	}
+	public void selectsessiondropdown(String session) {
+		utils.selectByValue(sessionDropdown, session);
+	}
+	public void clickcloseicon() {
+		utils.click(closeicon);
 	}
 	
 }

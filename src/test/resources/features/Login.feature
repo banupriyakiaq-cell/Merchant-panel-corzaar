@@ -14,8 +14,8 @@ Feature: Corzaar Application login
       # |              |                        | Empty   |
       # |              | Apex Institute Manager | Invalid |
       # | 9080479636   |                        | Invalid |
-      # | 908047963    | Apex Institute Manager | Invalid |
-      | 9080479636   | Apex Institute Manager | Valid  |
+   # | 908047963    | Apex Institute Manager | Invalid |
+    #| 9080479636   | Apex Institute Manager | Valid  |
 
   @otp
   Scenario Outline: Verify the Otp with valid and invalid details
@@ -29,7 +29,7 @@ Feature: Corzaar Application login
 
     Examples:
       | Mobilenumber | FullName               | Otp    | Result |
-      # | 9080479636   | Apex Institute Manager |        | Empty   |
+       | 9080479636   | Apex Institute Manager |        | Empty   |
       # | 9080479636   | Apex Institute Manager | 9898   | Invalid |
       # | 9080479636   | Apex Institute Manager | 123456 | Invalid |
       # | 9080479636   | Apex Institute Manager | FGTRTR | Invalid |

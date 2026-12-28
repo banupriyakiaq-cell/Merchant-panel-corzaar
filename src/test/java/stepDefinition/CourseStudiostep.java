@@ -16,7 +16,7 @@ public class CourseStudiostep {
 	CourseStudiopage course=new CourseStudiopage(driver);
 	
 	@Given("user is on merchant Dashboard page")
-	public void user_is_on_merchant_dashboard_page() {
+	public void user_is_on_merchant_dashboard_page() throws InterruptedException {
 	page.doLogin(Constants.MOBILE_NUMBER,Constants.FULL_NAME,Constants.OTP);
 	}
 	@When("user click the course studio module is navigate to respective page")

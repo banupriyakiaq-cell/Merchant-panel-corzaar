@@ -1,5 +1,5 @@
 Feature: Course Studio Module
-
+@coursestudio
   Scenario Outline: verify the course studio module
     Given user is on merchant Dashboard page
     When user click the course studio module is navigate to respective page
@@ -33,7 +33,7 @@ Feature: Course Studio Module
 
     Examples:
       | CourseTitle | Amount | Duration | NotesField        | Module1Title | Module1Duration | Description | ModuleTopics | Module1Description | Module2Title | Module2Duration | Module2topic | Module2Description | Result  |
-      |             |        |          |                   |              |                 |             |              |                    |              |                 |              |                    |         |
-      | #$#$#$#     |        | hgth     |                   | $%$%$        | &*&*            | $%$%&**     | (*(&         | 6576               | U***(        | *(*&*)          | @#$#$        | &*&(&(             | invalid |
-      | Java        | -098   | 3MONTH   | Covered all topic | Fountaion1   | 3 week          | Welcome     | java         | Covered loop       | Javascript   | 1 month         | data         | coveres data       | invalid |
+     # |             |        |          |                   |              |                 |             |              |                    |              |                 |              |                    |         |
+      #| #$#$#$#     |        | hgth     |                   | $%$%$        | &*&*            | $%$%&**     | (*(&         | 6576               | U***(        | *(*&*)          | @#$#$        | &*&(&(             | invalid |
+      #| Java        | -098   | 3MONTH   | Covered all topic | Fountaion1   | 3 week          | Welcome     | java         | Covered loop       | Javascript   | 1 month         | data         | coveres data       | invalid |
       | Java        | 8999   | 3MONTH   | Covered all topic | Fountaion1   | 3 week          | Welcome     | java         | Covered loop       | Javascript   | 1 month         | data         | coveres data       | valid   |

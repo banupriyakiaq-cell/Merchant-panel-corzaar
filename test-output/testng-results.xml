@@ -1,199 +1,545 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="0" failed="4" skipped="0">
+<testng-results ignored="0" total="9" passed="0" failed="9" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-24T14:10:22 IST" name="Default suite" finished-at="2026-12-24T14:12:47 IST" duration-ms="144581">
+  <suite started-at="2026-12-28T19:06:33 IST" name="Default suite" finished-at="2026-12-28T19:07:18 IST" duration-ms="45114">
     <groups>
       <group name="cucumber">
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-12-24T14:10:22 IST" name="Default test" finished-at="2026-12-24T14:12:47 IST" duration-ms="144581">
+    <test started-at="2026-12-28T19:06:33 IST" name="Default test" finished-at="2026-12-28T19:07:18 IST" duration-ms="45114">
       <class name="testRunner.TestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-24T14:10:22 IST" name="setUpClass" finished-at="2026-12-24T14:10:24 IST" duration-ms="1215" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:06:33 IST" name="setUpClass" finished-at="2026-12-28T19:06:35 IST" duration-ms="1622" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@1da5c19d]]>
+                <![CDATA[org.testng.TestRunner@2e29f28e]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-24T14:10:24 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-24T14:11:00 IST" duration-ms="36906" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:06:35 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T19:06:41 IST" duration-ms="6645" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA["verify the course studio module"]]>
+                <![CDATA["verify the Batches & Attendance Module"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA["Course Studio Module"]]>
+                <![CDATA["verify the merchant panel"]]>
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.TimeoutException">
+          <exception class="io.cucumber.testng.UndefinedStepException">
             <message>
-              <![CDATA[Expected condition failed: waiting for visibility of element found by By.xpath: //*[@name='otp'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@name='otp']"}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55561}, goog:processID: 30376, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55561/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: fe847e14dedbc5fcfb44b25519ba59cc]]>
+              <![CDATA[The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[@name='otp'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@name='otp']"}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55561}, goog:processID: 30376, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55561/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: fe847e14dedbc5fcfb44b25519ba59cc
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-at Utilities.Elementutils.sendKeys(Elementutils.java:68)
-at Pages.Loginpage.doLogin(Loginpage.java:102)
-at stepDefinition.CourseStudiostep.user_is_on_merchant_dashboard_page(CourseStudiostep.java:20)
-at ✽.user is on merchant Dashboard page(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/CourseStudio.feature:4)
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.user select the courses details in dropdown option "MERN (Technology)"(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-24T14:11:01 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-24T14:11:36 IST" duration-ms="35268" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:06:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T19:06:45 IST" duration-ms="3882" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA["verify the course studio module"]]>
+                <![CDATA["verify the Batches & Attendance Module"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA["Course Studio Module"]]>
+                <![CDATA["verify the merchant panel"]]>
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.TimeoutException">
+          <exception class="io.cucumber.testng.UndefinedStepException">
             <message>
-              <![CDATA[Expected condition failed: waiting for visibility of element found by By.xpath: //*[@name='otp'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@name='otp']"}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61135}, goog:processID: 23516, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61135/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 559b76d46c34bd9070f3279cc1297c20]]>
+              <![CDATA[The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[@name='otp'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@name='otp']"}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61135}, goog:processID: 23516, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61135/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 559b76d46c34bd9070f3279cc1297c20
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-at Utilities.Elementutils.sendKeys(Elementutils.java:68)
-at Pages.Loginpage.doLogin(Loginpage.java:102)
-at stepDefinition.CourseStudiostep.user_is_on_merchant_dashboard_page(CourseStudiostep.java:20)
-at ✽.user is on merchant Dashboard page(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/CourseStudio.feature:4)
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.user select the courses details in dropdown option "MERN (Technology)"(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-24T14:11:36 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-24T14:12:11 IST" duration-ms="35550" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:06:45 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T19:06:49 IST" duration-ms="3823" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA["verify the course studio module"]]>
+                <![CDATA["verify the Batches & Attendance Module"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA["Course Studio Module"]]>
+                <![CDATA["verify the merchant panel"]]>
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.TimeoutException">
+          <exception class="io.cucumber.testng.UndefinedStepException">
             <message>
-              <![CDATA[Expected condition failed: waiting for visibility of element found by By.xpath: //*[@name='otp'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@name='otp']"}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56282}, goog:processID: 16632, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56282/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 48ff880ed44bc09c6ee0c27bedf4c48b]]>
+              <![CDATA[The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[@name='otp'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@name='otp']"}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56282}, goog:processID: 16632, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56282/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 48ff880ed44bc09c6ee0c27bedf4c48b
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-at Utilities.Elementutils.sendKeys(Elementutils.java:68)
-at Pages.Loginpage.doLogin(Loginpage.java:102)
-at stepDefinition.CourseStudiostep.user_is_on_merchant_dashboard_page(CourseStudiostep.java:20)
-at ✽.user is on merchant Dashboard page(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/CourseStudio.feature:4)
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.user select the courses details in dropdown option "MERN (Technology)"(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-24T14:12:11 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-24T14:12:47 IST" duration-ms="35334" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:06:49 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T19:06:53 IST" duration-ms="3718" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA["verify the course studio module"]]>
+                <![CDATA["verify the Batches & Attendance Module"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA["Course Studio Module"]]>
+                <![CDATA["verify the merchant panel"]]>
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.TimeoutException">
+          <exception class="io.cucumber.testng.UndefinedStepException">
             <message>
-              <![CDATA[Expected condition failed: waiting for visibility of element found by By.xpath: //*[@name='otp'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@name='otp']"}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50213}, goog:processID: 31572, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50213/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 225a22e82be469a433172fbb9abb4b28]]>
+              <![CDATA[The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[@name='otp'], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@name='otp']"}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: '4.51.0', revision: '35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50213}, goog:processID: 31572, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50213/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 225a22e82be469a433172fbb9abb4b28
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-at Utilities.Elementutils.sendKeys(Elementutils.java:68)
-at Pages.Loginpage.doLogin(Loginpage.java:102)
-at stepDefinition.CourseStudiostep.user_is_on_merchant_dashboard_page(CourseStudiostep.java:20)
-at ✽.user is on merchant Dashboard page(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/CourseStudio.feature:4)
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.user select the courses details in dropdown option "MERN (Technology)"(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-24T14:12:47 IST" name="tearDownClass" finished-at="2026-12-24T14:12:47 IST" duration-ms="219" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:06:53 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T19:06:57 IST" duration-ms="4769" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify the Batches & Attendance Module"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["verify the merchant panel"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.user select the courses details in dropdown option "MERN (Technology)"(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:06:58 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T19:07:01 IST" duration-ms="3760" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify the Batches & Attendance Module"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["verify the merchant panel"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.user select the courses details in dropdown option "MERN (Technology)"(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:07:01 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T19:07:08 IST" duration-ms="6477" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify the Batches & Attendance Module"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["verify the merchant panel"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.user select the courses details in dropdown option "MERN (Technology)"(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:07:08 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T19:07:12 IST" duration-ms="4682" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify the Batches & Attendance Module"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["verify the merchant panel"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'user select the courses details in dropdown option "MERN (Technology)"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("user select the courses details in dropdown option {string}")
+public void user_select_the_courses_details_in_dropdown_option(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the  name {string}")
+public void user_enter_the_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.user select the courses details in dropdown option "MERN (Technology)"(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:07:12 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T19:07:17 IST" duration-ms="4683" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify the Attendance matrix window"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["verify the merchant panel"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="io.cucumber.testng.UndefinedStepException">
+            <message>
+              <![CDATA[The step 'user enter serach name "Anu"' and 6 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("user enter serach name {string}")
+public void user_enter_serach_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user select the dropdown {string}")
+public void user_select_the_dropdown(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the start date {string}")
+public void user_enter_the_start_date(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the end date {string}")
+public void user_enter_the_end_date(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user select session {string}")
+public void user_select_session(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user click export attendance")
+public void user_click_export_attendance() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("user click close icon")
+public void user_click_close_icon() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'user enter serach name "Anu"' and 6 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("user enter serach name {string}")
+public void user_enter_serach_name(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user select the dropdown {string}")
+public void user_select_the_dropdown(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the start date {string}")
+public void user_enter_the_start_date(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user enter the end date {string}")
+public void user_enter_the_end_date(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user select session {string}")
+public void user_select_session(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("user click export attendance")
+public void user_click_export_attendance() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("user click close icon")
+public void user_click_close_icon() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+at ✽.user enter serach name "Anu"(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:32)
+]]>
+            </full-stacktrace>
+          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestRunner@4310d43]" started-at="2026-12-28T19:07:17 IST" name="tearDownClass" finished-at="2026-12-28T19:07:18 IST" duration-ms="847" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->

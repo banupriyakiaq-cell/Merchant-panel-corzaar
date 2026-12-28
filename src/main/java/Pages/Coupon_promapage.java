@@ -21,5 +21,29 @@ private By submitbutton = By.xpath("//*[text()='Submit for Approval']");
 private By cancelbutton = By.xpath("//*[text()='Cancel']");
 private By cancelicon = By.xpath("//*[@fill='currentColor']");
 
-
+public Coupon_promapage(WebDriver driver) {
+	this.utils= new Elementutils(driver);
+	this.driver=driver;
+}
+public void clickcouponpromolink() {
+	utils.click(couponpromolink);
+}
+public void clickcreatebutton() {
+	utils.click(createcouponbutton);
+}
+public void entercouponcode(String PromoCode) {
+	utils.sendKeys(couponcodefield, PromoCode);
+}
+public void enterdiscount(String Percentage) {
+	utils.sendKeys(discountfield, Percentage);
+}
+public void clicksubmitbutton() {
+	utils.click(submitbutton);
+}
+public void clickcancelbutton() {
+	utils.click(cancelbutton);
+}
+public void clickcancelicon() {
+	utils.click(cancelicon);
+}
 }

@@ -6,8 +6,8 @@ import org.testng.annotations.DataProvider;
 import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 
-@CucumberOptions(features = "src\\test\\resources\\features\\CourseStudio.feature",
-//tags="@otp",
+@CucumberOptions(features = "src\\test\\resources\\features\\BatchesAttendence.feature",
+//tags="@coursestudio",
 glue= { "stepDefinition","hooks" },
 plugin = {"pretty" ,
 		"html:target/cucumber-report.html",

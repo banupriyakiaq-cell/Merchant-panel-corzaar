@@ -31,6 +31,7 @@ public class driverFactory {
 				WebDriverManager.chromedriver().setup();
 
 				ChromeOptions options = new ChromeOptions();
+				//options.addArguments("--incognito");
 
 				Map<String, Object> preferences = new HashMap<>();
 				preferences.put("download.default_directory", downloadPath);

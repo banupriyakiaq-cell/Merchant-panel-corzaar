@@ -5,6 +5,8 @@ import java.io.IOException;
 import java.sql.Date;
 import java.text.SimpleDateFormat;
 import java.time.Duration;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Set;
 
 import org.apache.commons.io.FileUtils;
@@ -371,4 +373,14 @@ public class Elementutils {
 		File file = new File(getDownloadedFilePath(fileName));
 		return file.exists() && file.delete();
 	}
+	//get all text(multiple validation)
+	public List<String> getAllText(By locator){
+		List<WebElement> elements=wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(locator));
+		List<String>messages =new ArrayList<>();
+		for(WebElement element:elements) {
+			messages.add(element.getText());
+		}
+		return messages;
+				}
+	
 }
