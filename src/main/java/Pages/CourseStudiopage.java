@@ -26,7 +26,7 @@ public class CourseStudiopage {
 	private By deletemodule = By.xpath("//*[@aria-label='Remove topic 2']");
 	private By DeliveryFormatDropdown = By.xpath("//*[@name='deliveryFormat']");
 	private By courseoverviewfield = By.xpath("//*[@name='overview']");
-	private By downloadbutton	= By.xpath("//label[@for='course-thumbnail']");
+	private By downloadbutton	= By.xpath("//input[@id='course-thumbnail']");
 	private By Addmodule =By.xpath("//*[text()='Add Module']");
 	private By moduleonetitle=By.xpath("//*[@name='modules.0.title']");
 	private By moduleduration = By.xpath("//*[@name='modules.0.duration']");
@@ -36,6 +36,7 @@ public class CourseStudiopage {
 	private By moduledurationtwo = By.xpath("//*[@name='modules.1.duration']");
 	private By moduledescriptiontwo = By.xpath("//*[@name='modules.1.description']");
 	private By moduletopictwo = By.xpath("//*[@name='modules.0.topics.0.name']");
+	private By publiccoursebutton = By.xpath("//*[@data-testid='create-course-popup-publish-course-button']");
 	private By cancelbutton	=By.xpath("//*[text()='Cancel']");
 	private By cancelicon= By.xpath("(//*[@class='inline-flex size-[18px] shrink-0 items-center justify-center leading-none [&>svg]:size-full'])[26]");
 	private By editicon= By.xpath("(//*[@class='inline-flex size-[18px] shrink-0 items-center justify-center leading-none [&>svg]:size-full'])[6]");
@@ -92,8 +93,8 @@ public class CourseStudiopage {
 	public void EnterDurationone(String Module1Duration) {
 		utils.sendKeys(moduleduration, Module1Duration);
 	}
-	public void Enterdescriptionone(String Description) {
-		utils.sendKeys(moduledescriptionField, Description);
+	public void Enterdescriptionone(String Module1Duration) {
+		utils.sendKeys(moduledescriptionField, Module1Duration);
 	}
 	public void  Entermoduletopic(String ModuleTopics) {
 		utils.sendKeys(moduletopic , ModuleTopics);
@@ -109,6 +110,12 @@ public class CourseStudiopage {
 	}
 	public void entertopictwo(String Module2topic) {
 		utils.sendKeys(moduletopictwo, Module2topic);
+	}
+	public void enetrdescriptiontwo(String Module2Description) {
+		utils.sendKeys( moduledescriptiontwo, Module2Description);
+	}
+	public void clickpubliccoursenutton() {
+		utils.click(publiccoursebutton);
 	}
 	public void clickcancelbutton() {
 		utils.click(cancelbutton);
@@ -136,6 +143,10 @@ public class CourseStudiopage {
 	}
 	public boolean isdeletetosatermessagedisplated() {
 		return utils.isDisplayed(deletetostermessage);
+	}
+	public void uploadimage(String imagepath) {
+		utils.uploadFileWithWait(downloadbutton,imagepath);
+		
 	}
 	
 }

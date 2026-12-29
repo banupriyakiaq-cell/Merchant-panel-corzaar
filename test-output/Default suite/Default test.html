@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/9/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>0/2/0</td>
 </tr><tr>
-<td>Started on:</td><td>Mon Dec 28 19:06:33 IST 2026</td>
+<td>Started on:</td><td>Tue Dec 29 17:37:17 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>45 seconds (45114 ms)</td>
+<tr><td>Total time:</td><td>80 seconds (80619 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -77,378 +77,68 @@ function toggleAllBoxes() {
 </tr>
 <tr>
 <td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Batches & Attendance Module", "verify the merchant panel"</td>
-<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1009260571", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1009260571'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[@placeholder=&apos;Select Days&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//*[@placeholder=&apos;Select Days&apos;]&quot;}.
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52845}, goog:processID: 12268, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52845/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8331652cb7206e46f275ad30549e5f89
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at Utilities.Elementutils.sendKeys(Elementutils.java:70)
+	at Pages.BatchesAttendencepage.enterweeklydays(BatchesAttendencepage.java:63)
+	at stepDefinition.BatchesAttendencestep.user_enter_the_date_in(BatchesAttendencestep.java:45)
+	at ✽.user enter the date in &quot;4&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:9)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2039264985", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2039264985'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[@placeholder=&apos;Select Days&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//*[@placeholder=&apos;Select Days&apos;]&quot;}.
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52845}, goog:processID: 12268, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52845/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8331652cb7206e46f275ad30549e5f89
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at Utilities.Elementutils.sendKeys(Elementutils.java:70)
+	at Pages.BatchesAttendencepage.enterweeklydays(BatchesAttendencepage.java:63)
+	at stepDefinition.BatchesAttendencestep.user_enter_the_date_in(BatchesAttendencestep.java:45)
+	at ✽.user enter the date in &quot;4&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:9)
 </pre></div></td>
-<td>4</td>
-<td>testRunner.TestRunner@4310d43</td></tr>
-<tr>
-<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Batches & Attendance Module", "verify the merchant panel"</td>
-<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div><a href='#' onClick='toggleBox("stack-trace640294829", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace640294829'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div></td>
-<td>6</td>
-<td>testRunner.TestRunner@4310d43</td></tr>
-<tr>
-<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Batches & Attendance Module", "verify the merchant panel"</td>
-<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div><a href='#' onClick='toggleBox("stack-trace307046074", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace307046074'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div></td>
-<td>3</td>
-<td>testRunner.TestRunner@4310d43</td></tr>
-<tr>
-<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Batches & Attendance Module", "verify the merchant panel"</td>
-<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div><a href='#' onClick='toggleBox("stack-trace121597447", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace121597447'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div></td>
-<td>3</td>
-<td>testRunner.TestRunner@4310d43</td></tr>
-<tr>
-<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Batches & Attendance Module", "verify the merchant panel"</td>
-<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1233049719", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1233049719'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div></td>
-<td>4</td>
-<td>testRunner.TestRunner@4310d43</td></tr>
-<tr>
-<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Batches & Attendance Module", "verify the merchant panel"</td>
-<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1308088814", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1308088814'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div></td>
-<td>6</td>
-<td>testRunner.TestRunner@4310d43</td></tr>
-<tr>
-<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Batches & Attendance Module", "verify the merchant panel"</td>
-<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1146719991", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1146719991'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div></td>
-<td>3</td>
-<td>testRunner.TestRunner@4310d43</td></tr>
+<td>42</td>
+<td>testRunner.TestRunner@4efac082</td></tr>
 <tr>
 <td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Attendance matrix window", "verify the merchant panel"</td>
-<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user enter serach name &quot;Anu&quot;&apos; and 6 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@Given(&quot;user enter serach name {string}&quot;)
-public void user_enter_serach_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user select the dropdown {string}&quot;)
-public void user_select_the_dropdown(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the start date {string}&quot;)
-public void user_enter_the_start_date(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the end date {string}&quot;)
-public void user_enter_the_end_date(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user select session {string}&quot;)
-public void user_select_session(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user click export attendance&quot;)
-public void user_click_export_attendance() {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@Then(&quot;user click close icon&quot;)
-public void user_click_close_icon() {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
+<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //input[@placeholder=&apos;Search by name, Student ID or Email&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@placeholder=&apos;Search by name, Student ID or Email&apos;]&quot;}.
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59904}, goog:processID: 1104, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59904/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 27e2d8b95e484a0aa313330c7644a3b5
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at Utilities.Elementutils.sendKeys(Elementutils.java:70)
+	at Pages.BatchesAttendencepage.entername(BatchesAttendencepage.java:93)
+	at stepDefinition.BatchesAttendencestep.user_enter_serach_name(BatchesAttendencestep.java:94)
 	at ✽.user enter serach name &quot;Anu&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:32)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1172814713", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1172814713'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user enter serach name &quot;Anu&quot;&apos; and 6 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@Given(&quot;user enter serach name {string}&quot;)
-public void user_enter_serach_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user select the dropdown {string}&quot;)
-public void user_select_the_dropdown(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the start date {string}&quot;)
-public void user_enter_the_start_date(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the end date {string}&quot;)
-public void user_enter_the_end_date(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user select session {string}&quot;)
-public void user_select_session(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user click export attendance&quot;)
-public void user_click_export_attendance() {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@Then(&quot;user click close icon&quot;)
-public void user_click_close_icon() {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
+</pre></div><a href='#' onClick='toggleBox("stack-trace1571815485", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1571815485'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //input[@placeholder=&apos;Search by name, Student ID or Email&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@placeholder=&apos;Search by name, Student ID or Email&apos;]&quot;}.
+(tried for 30 seconds with 500 milliseconds interval)
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59904}, goog:processID: 1104, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59904/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 27e2d8b95e484a0aa313330c7644a3b5
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
+	at Utilities.Elementutils.sendKeys(Elementutils.java:70)
+	at Pages.BatchesAttendencepage.entername(BatchesAttendencepage.java:93)
+	at stepDefinition.BatchesAttendencestep.user_enter_serach_name(BatchesAttendencestep.java:94)
 	at ✽.user enter serach name &quot;Anu&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:32)
 </pre></div></td>
-<td>4</td>
-<td>testRunner.TestRunner@4310d43</td></tr>
-<tr>
-<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Batches & Attendance Module", "verify the merchant panel"</td>
-<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div><a href='#' onClick='toggleBox("stack-trace899476243", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace899476243'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;user select the courses details in dropdown option &quot;MERN (Technology)&quot;&apos; and 1 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
-
-@When(&quot;user select the courses details in dropdown option {string}&quot;)
-public void user_select_the_courses_details_in_dropdown_option(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When(&quot;user enter the  name {string}&quot;)
-public void user_enter_the_name(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-	at ✽.user select the courses details in dropdown option &quot;MERN (Technology)&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:7)
-</pre></div></td>
-<td>3</td>
-<td>testRunner.TestRunner@4310d43</td></tr>
+<td>36</td>
+<td>testRunner.TestRunner@4efac082</td></tr>
 </table><p>
 </body>
 </html>

@@ -16,7 +16,7 @@ public class BatchesAttendencepage {
 	private By createbutton = By.xpath("//*[text()='Create Cohort Batch']");
 	private By coursedropdown = By.xpath("//*[@name='course']");
 	private By coordinatorfield = By.xpath("//*[@placeholder='Enter Coordinator']");
-	private By weeklyfield = By.xpath("//*[@placeholder='Select Days']");
+	private By weeklyfield = By.xpath("//*[@id='weeklySchedule']");
 	private By batchNamefield =By.xpath("//*[@placeholder='Enter Batch Name']");
 	private By startdate = By.xpath("//*[@name='startDate']");
 	private By enddate = By.xpath("//*[@name='EndDate']");
@@ -39,6 +39,9 @@ public class BatchesAttendencepage {
 	private By Studentvertical = By.xpath("//div[@class='shrink-0 w-[460px] min-w-[460px] h-[150px] max-h-[150px] overflow-y-auto overflow-x-hidden']");
 	private By exportbutton = By.xpath("//*[text()='Export attendance']");
 	private By closeicon = By.xpath("//*[@fill='currentColor']");
+	private By commonerror=By.xpath("//p[contains(@class,'text-red')]");
+	private By datefielderror = By.xpath("//p[contains(@class,'mt-1 text-xs')]");
+	private By linkerrormessage = By.xpath("//*[@class='text-red-600 mt-1 text-sm']");
 	
 	public BatchesAttendencepage(WebDriver driver) {
 		this.utils = new Elementutils(driver);
@@ -60,7 +63,7 @@ public class BatchesAttendencepage {
 		utils.sendKeys(coordinatorfield, Coordinator);
 	}
 	public void enterweeklydays(String WeeklyShedule) {
-		utils.sendKeys(weeklyfield, WeeklyShedule);
+		 utils.selectByVisibleText(weeklyfield, WeeklyShedule);
 	}
 	public void enterBatchname(String BatchName) {
 		utils.sendKeys(batchNamefield, BatchName);
@@ -103,6 +106,10 @@ public class BatchesAttendencepage {
 	}
 	public void selectsessiondropdown(String session) {
 		utils.selectByValue(sessionDropdown, session);
+	}
+	
+	public void clickexportbutton() {
+		utils.click(exportbutton);
 	}
 	public void clickcloseicon() {
 		utils.click(closeicon);

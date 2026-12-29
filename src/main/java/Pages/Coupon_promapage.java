@@ -37,6 +37,7 @@ public void entercouponcode(String PromoCode) {
 public void enterdiscount(String Percentage) {
 	utils.sendKeys(discountfield, Percentage);
 }
+//public void enterpromotionfield(String )
 public void clicksubmitbutton() {
 	utils.click(submitbutton);
 }

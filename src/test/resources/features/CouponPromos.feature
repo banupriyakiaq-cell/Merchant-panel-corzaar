@@ -6,7 +6,7 @@ Feature: Verify the merchant panel
     And user click the create coupon button and the popoup window open
     And user enter the code "<PromoCode>"
     And user enter the percentage field "<Percentage>"
-    And user enter the hearline in "<PromotionHeadline>"
+    And user enter the headline in "<PromotionHeadline>"
     And user enter the offer details "<Offer>"
     And user select dropdown option the course details
     And user click the submit button and verify the "<Result>"

@@ -4,11 +4,8 @@ Feature: verify the overview module
   Scenario: verify the overview module
     Given User is on the Dashboard page
     When user clicks the sidebar collapse arrow
-    And sidebar should be collapsed
-    And sidebar icons should be displayed
-    And user click on the sidebar expend arrow
-    Then sidebar should be expended
-    And click refersh button
+    And  user validate the sidebar expand and collapse
+	Then  click refersh button
 
   Scenario Outline: verify the filter option
     Given user clik the "<DateRange>" dropdown
@@ -32,3 +29,5 @@ Feature: verify the overview module
     When user click the day link
     And user click the week link
     And user click the month link
+    And user click the create promotion button
+	And user click Batches schedule

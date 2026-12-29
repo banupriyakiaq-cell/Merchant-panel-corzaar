@@ -10,13 +10,14 @@ Feature: Corzaar Application login
     Then User will navigate to the dashboard with "<Result>"
 
     Examples:
-      | Mobilenumber | FullName               | Result |
-      # |              |                        | Empty   |
-      # |              | Apex Institute Manager | Invalid |
-      # | 9080479636   |                        | Invalid |
-   # | 908047963    | Apex Institute Manager | Invalid |
-    #| 9080479636   | Apex Institute Manager | Valid  |
+      | Mobilenumber | FullName | Result |
 
+  # |              |                        | Empty   |
+  # |              | Apex Institute Manager | Invalid |
+  # | 9080479636   |                        | Invalid |
+  # | 908047963    | Apex Institute Manager | Invalid |
+  # | 9080479636   | Apex Institute Manager | Valid  |
+  
   @otp
   Scenario Outline: Verify the Otp with valid and invalid details
     Given User is on Home page and click the sign in button
@@ -29,7 +30,7 @@ Feature: Corzaar Application login
 
     Examples:
       | Mobilenumber | FullName               | Otp    | Result |
-       | 9080479636   | Apex Institute Manager |        | Empty   |
+      | 9080479636   | Apex Institute Manager |        | Empty  |
       # | 9080479636   | Apex Institute Manager | 9898   | Invalid |
       # | 9080479636   | Apex Institute Manager | 123456 | Invalid |
       # | 9080479636   | Apex Institute Manager | FGTRTR | Invalid |

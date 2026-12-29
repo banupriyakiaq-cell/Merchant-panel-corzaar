@@ -1,12 +1,22 @@
 package stepDefinition;
 
+import org.openqa.selenium.WebDriver;
+
+import DriverFactory.driverFactory;
+import Pages.Funnalinsightpage;
+import Pages.Loginpage;
+import Utilities.Constants;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.When;
 
 public class Funnalinsightsstep {
+WebDriver driver = driverFactory.getDriver();
+Loginpage page = new Loginpage(driver);
+Funnalinsightpage fl = new Funnalinsightpage(driver);
 
 	@Given("user is on merchant Panel home page")
-	public void user_is_on_merchant_panel_home_page() {
+	public void user_is_on_merchant_panel_home_page() throws InterruptedException {
+		//page.doLogin(Constants.MOBILE_NUMBER,Constants.FULL_NAME,Constants.OTP);
 
 	}
 
