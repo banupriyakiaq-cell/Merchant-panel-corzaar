@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/2/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>0/4/0</td>
 </tr><tr>
-<td>Started on:</td><td>Tue Dec 29 17:37:17 IST 2026</td>
+<td>Started on:</td><td>Wed Dec 30 19:08:08 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>80 seconds (80619 ms)</td>
+<tr><td>Total time:</td><td>49 seconds (49616 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,68 +76,110 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Batches & Attendance Module", "verify the merchant panel"</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[@placeholder=&apos;Select Days&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//*[@placeholder=&apos;Select Days&apos;]&quot;}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52845}, goog:processID: 12268, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52845/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 8331652cb7206e46f275ad30549e5f89
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-	at Utilities.Elementutils.sendKeys(Elementutils.java:70)
-	at Pages.BatchesAttendencepage.enterweeklydays(BatchesAttendencepage.java:63)
-	at stepDefinition.BatchesAttendencestep.user_enter_the_date_in(BatchesAttendencestep.java:45)
-	at ✽.user enter the date in &quot;4&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:9)
-</pre></div><a href='#' onClick='toggleBox("stack-trace2039264985", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace2039264985'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[@placeholder=&apos;Select Days&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//*[@placeholder=&apos;Select Days&apos;]&quot;}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52845}, goog:processID: 12268, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52845/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 8331652cb7206e46f275ad30549e5f89
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-	at Utilities.Elementutils.sendKeys(Elementutils.java:70)
-	at Pages.BatchesAttendencepage.enterweeklydays(BatchesAttendencepage.java:63)
-	at stepDefinition.BatchesAttendencestep.user_enter_the_date_in(BatchesAttendencestep.java:45)
-	at ✽.user enter the date in &quot;4&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:9)
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Funnel Insight", "Verify the Merchant panel"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;verify the dashboard updated details is displayed correctly&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@When(&quot;verify the dashboard updated details is displayed correctly&quot;)
+public void verify_the_dashboard_updated_details_is_displayed_correctly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.verify the dashboard updated details is displayed correctly(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:10)
+</pre></div><a href='#' onClick='toggleBox("stack-trace82973602", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace82973602'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;verify the dashboard updated details is displayed correctly&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@When(&quot;verify the dashboard updated details is displayed correctly&quot;)
+public void verify_the_dashboard_updated_details_is_displayed_correctly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.verify the dashboard updated details is displayed correctly(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:10)
 </pre></div></td>
-<td>42</td>
+<td>12</td>
 <td>testRunner.TestRunner@4efac082</td></tr>
 <tr>
-<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Attendance matrix window", "verify the merchant panel"</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //input[@placeholder=&apos;Search by name, Student ID or Email&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@placeholder=&apos;Search by name, Student ID or Email&apos;]&quot;}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59904}, goog:processID: 1104, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59904/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 27e2d8b95e484a0aa313330c7644a3b5
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-	at Utilities.Elementutils.sendKeys(Elementutils.java:70)
-	at Pages.BatchesAttendencepage.entername(BatchesAttendencepage.java:93)
-	at stepDefinition.BatchesAttendencestep.user_enter_serach_name(BatchesAttendencestep.java:94)
-	at ✽.user enter serach name &quot;Anu&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:32)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1571815485", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1571815485'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //input[@placeholder=&apos;Search by name, Student ID or Email&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@placeholder=&apos;Search by name, Student ID or Email&apos;]&quot;}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59904}, goog:processID: 1104, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59904/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 27e2d8b95e484a0aa313330c7644a3b5
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-	at Utilities.Elementutils.sendKeys(Elementutils.java:70)
-	at Pages.BatchesAttendencepage.entername(BatchesAttendencepage.java:93)
-	at stepDefinition.BatchesAttendencestep.user_enter_serach_name(BatchesAttendencestep.java:94)
-	at ✽.user enter serach name &quot;Anu&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:32)
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Funnel Insight", "Verify the Merchant panel"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;verify the dashboard updated details is displayed correctly&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@When(&quot;verify the dashboard updated details is displayed correctly&quot;)
+public void verify_the_dashboard_updated_details_is_displayed_correctly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.verify the dashboard updated details is displayed correctly(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:10)
+</pre></div><a href='#' onClick='toggleBox("stack-trace501530336", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace501530336'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;verify the dashboard updated details is displayed correctly&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@When(&quot;verify the dashboard updated details is displayed correctly&quot;)
+public void verify_the_dashboard_updated_details_is_displayed_correctly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.verify the dashboard updated details is displayed correctly(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:10)
 </pre></div></td>
-<td>36</td>
+<td>11</td>
+<td>testRunner.TestRunner@4efac082</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Funnel Insight", "Verify the Merchant panel"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;verify the dashboard updated details is displayed correctly&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@When(&quot;verify the dashboard updated details is displayed correctly&quot;)
+public void verify_the_dashboard_updated_details_is_displayed_correctly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.verify the dashboard updated details is displayed correctly(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:10)
+</pre></div><a href='#' onClick='toggleBox("stack-trace806073091", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace806073091'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;verify the dashboard updated details is displayed correctly&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@When(&quot;verify the dashboard updated details is displayed correctly&quot;)
+public void verify_the_dashboard_updated_details_is_displayed_correctly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.verify the dashboard updated details is displayed correctly(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:10)
+</pre></div></td>
+<td>13</td>
+<td>testRunner.TestRunner@4efac082</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "verify the Funnel Insight", "Verify the Merchant panel"</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with text: java
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:400)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:128)
+	at Utilities.Elementutils.selectByVisibleText(Elementutils.java:125)
+	at Pages.Funnalinsightpage.selectcoursedropdown(Funnalinsightpage.java:30)
+	at stepDefinition.Funnalinsightsstep.user_select_the_coursedropdown(Funnalinsightsstep.java:27)
+	at ✽.user select the coursedropdown &quot;java&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:6)
+</pre></div><a href='#' onClick='toggleBox("stack-trace869758554", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace869758554'><pre>org.openqa.selenium.NoSuchElementException: Cannot locate option with text: java
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:400)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:128)
+	at Utilities.Elementutils.selectByVisibleText(Elementutils.java:125)
+	at Pages.Funnalinsightpage.selectcoursedropdown(Funnalinsightpage.java:30)
+	at stepDefinition.Funnalinsightsstep.user_select_the_coursedropdown(Funnalinsightsstep.java:27)
+	at ✽.user select the coursedropdown &quot;java&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:6)
+</pre></div></td>
+<td>10</td>
 <td>testRunner.TestRunner@4efac082</td></tr>
 </table><p>
 </body>

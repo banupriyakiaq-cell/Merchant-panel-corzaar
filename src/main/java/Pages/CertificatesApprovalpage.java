@@ -5,11 +5,11 @@ import java.util.List;
 
 import javax.print.DocFlavor.BYTE_ARRAY;
 
-import org.apache.velocity.app.event.ReferenceInsertionEventHandler.referenceInsertExecutor;
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.testng.Assert;
 
 import Utilities.Elementutils;
 
@@ -161,4 +161,36 @@ private By validationmessagecertificate = By.xpath("//*[@class='text-red-600 mt-
 		JavascriptExecutor js =(JavascriptExecutor)driver;
 		return(String)js.executeScript("return arguments[0].validationmessage;",driver.findElement(learnernamefield));
 	}
+	//selected dropdown option matches the expected option
+	public void validateCoursename(String expectedoption) {
+		String actualOption = utils.getText(assisncoursedropdown);
+		Assert.assertEquals(actualOption,expectedoption);
+	}
+	 
+	public void validatecertificateCoursename(String expectedoption) {
+		String actualOption = utils.getText(coursenamedropdown);
+		Assert.assertEquals(actualOption,expectedoption);
+	}
+	//verify the entered name is correctly displayed in the input field
+	public void validatename(String expectedvalue) {
+		 String actualvalue = utils.getAttribute( Templatenamefield,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 }
+	public void validateTitlename(String expectedvalue) {
+		 String actualvalue = utils.getAttribute( signatoryfield,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 }
+	public void validatelearnername(String expectedvalue) {
+		 String actualvalue = utils.getAttribute( learnernamefield,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 }
+	public void validateid(String expectedvalue) {
+		 String actualvalue = utils.getAttribute(  learnerid,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 }
+	public void validatedate(String expectedvalue) {
+		 String actualvalue = utils.getAttribute(  DateField,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 }
+	 
 }

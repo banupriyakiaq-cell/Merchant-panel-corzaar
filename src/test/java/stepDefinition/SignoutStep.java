@@ -44,24 +44,5 @@ public class SignoutStep {
 		sp.clicklogoutbutton();
 	}
 
-	@Given("user click the Graphical icon previouse period")
-	public void user_click_the_graphical_icon_previouse_period() {
-
-	}
-
-	@When("user click the day link")
-	public void user_click_the_day_link() {
-
-	}
-
-	@When("user click the week link")
-	public void user_click_the_week_link() {
-
-	}
-
-	@When("user click the month link")
-	public void user_click_the_month_link() {
-
-	}
-
+	
 }

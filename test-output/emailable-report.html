@@ -9,37 +9,54 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="8">Default suite</th></tr>
-<tr><td><a href="#t0">Default test</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">2</td><td class="num">80,619</td><td></td><td></td></tr>
+<tr><td><a href="#t0">Default test</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">4</td><td class="num">49,616</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="2">testRunner.TestRunner</td><td><a href="#m0">runScenario</a></td><td rowspan="2">1798546039065</td><td rowspan="2">42768</td></tr><tr class="failedeven"><td><a href="#m1">runScenario</a></td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="4">testRunner.TestRunner</td><td><a href="#m0">runScenario</a></td><td rowspan="4">1798637911353</td><td rowspan="4">12500</td></tr><tr class="failedeven"><td><a href="#m1">runScenario</a></td></tr><tr class="failedeven"><td><a href="#m2">runScenario</a></td></tr><tr class="failedeven"><td><a href="#m3">runScenario</a></td></tr></tbody>
 </table>
-<h2>Default test</h2><h3 id="m0">testRunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;verify the Batches &amp; Attendance Module&quot;</td><td>&quot;verify the merchant panel&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //*[@placeholder=&apos;Select Days&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//*[@placeholder=&apos;Select Days&apos;]&quot;}.
-(tried for 30 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52845}, goog:processID: 12268, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52845/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 8331652cb7206e46f275ad30549e5f89
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-	at Utilities.Elementutils.sendKeys(Elementutils.java:70)
-	at Pages.BatchesAttendencepage.enterweeklydays(BatchesAttendencepage.java:63)
-	at stepDefinition.BatchesAttendencestep.user_enter_the_date_in(BatchesAttendencestep.java:45)
-	at ✽.user enter the date in &quot;4&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:9)
+<h2>Default test</h2><h3 id="m0">testRunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;verify the Funnel Insight&quot;</td><td>&quot;Verify the Merchant panel&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">io.cucumber.testng.UndefinedStepException: The step &apos;verify the dashboard updated details is displayed correctly&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@When(&quot;verify the dashboard updated details is displayed correctly&quot;)
+public void verify_the_dashboard_updated_details_is_displayed_correctly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.verify the dashboard updated details is displayed correctly(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:10)
 </div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">testRunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;verify the Attendance matrix window&quot;</td><td>&quot;verify the merchant panel&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //input[@placeholder=&apos;Search by name, Student ID or Email&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@placeholder=&apos;Search by name, Student ID or Email&apos;]&quot;}.
-(tried for 30 seconds with 500 milliseconds interval)
+<h3 id="m1">testRunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;verify the Funnel Insight&quot;</td><td>&quot;Verify the Merchant panel&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">io.cucumber.testng.UndefinedStepException: The step &apos;verify the dashboard updated details is displayed correctly&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@When(&quot;verify the dashboard updated details is displayed correctly&quot;)
+public void verify_the_dashboard_updated_details_is_displayed_correctly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.verify the dashboard updated details is displayed correctly(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:10)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">testRunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;verify the Funnel Insight&quot;</td><td>&quot;Verify the Merchant panel&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">io.cucumber.testng.UndefinedStepException: The step &apos;verify the dashboard updated details is displayed correctly&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@When(&quot;verify the dashboard updated details is displayed correctly&quot;)
+public void verify_the_dashboard_updated_details_is_displayed_correctly() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.verify the dashboard updated details is displayed correctly(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:10)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">testRunner.TestRunner#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;verify the Funnel Insight&quot;</td><td>&quot;Verify the Merchant panel&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">org.openqa.selenium.NoSuchElementException: Cannot locate option with text: java
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
 Build info: version: &apos;4.51.0&apos;, revision: &apos;35c5fab 35c5fab4a58fa5878edb255eb7747b04ca51a015&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\Users\KIAQ_L~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59904}, goog:processID: 1104, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59904/devtoo..., se:cdpVersion: 152.0.7977.83, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 27e2d8b95e484a0aa313330c7644a3b5
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-	at Utilities.Elementutils.sendKeys(Elementutils.java:70)
-	at Pages.BatchesAttendencepage.entername(BatchesAttendencepage.java:93)
-	at stepDefinition.BatchesAttendencestep.user_enter_serach_name(BatchesAttendencestep.java:94)
-	at ✽.user enter serach name &quot;Anu&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/BatchesAttendence.feature:32)
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:400)
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:128)
+	at Utilities.Elementutils.selectByVisibleText(Elementutils.java:125)
+	at Pages.Funnalinsightpage.selectcoursedropdown(Funnalinsightpage.java:30)
+	at stepDefinition.Funnalinsightsstep.user_select_the_coursedropdown(Funnalinsightsstep.java:27)
+	at ✽.user select the coursedropdown &quot;java&quot;(file:///C:/Users/Kiaq_Lap_63/eclipse-workspace/CORZAAR-MERCHANT-PANEL/src/test/resources/features/FunnalInsights.feature:6)
 </div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

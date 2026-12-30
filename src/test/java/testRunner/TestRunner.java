@@ -1,4 +1,4 @@
- package testRunner;
+  package testRunner;
 
 import org.testng.ITestContext;
 import org.testng.annotations.DataProvider;
@@ -6,8 +6,8 @@ import org.testng.annotations.DataProvider;
 import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 
-@CucumberOptions(features = "src\\test\\resources\\features\\BatchesAttendence.feature",
-//tags="@coursestudio",
+@CucumberOptions(features = "src\\test\\resources\\features\\FunnalInsights.feature",
+//tags="@Searchfield",
 glue= { "stepDefinition","hooks" },
 plugin = {"pretty" ,
 		"html:target/cucumber-report.html",

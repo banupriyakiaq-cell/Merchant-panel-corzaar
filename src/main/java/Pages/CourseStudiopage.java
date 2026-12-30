@@ -3,7 +3,6 @@ package Pages;
 import java.security.PrivateKey;
 import java.util.List;
 
-import org.apache.velocity.app.event.ReferenceInsertionEventHandler.referenceInsertExecutor;
 import org.openqa.selenium.By;
 import org.openqa.selenium.ElementClickInterceptedException;
 import org.openqa.selenium.WebDriver;
@@ -148,5 +147,6 @@ public class CourseStudiopage {
 		utils.uploadFileWithWait(downloadbutton,imagepath);
 		
 	}
-	
+	//selected dropdown option matches the expected option
+		//verify the entered name is correctly displayed in the input field
 }

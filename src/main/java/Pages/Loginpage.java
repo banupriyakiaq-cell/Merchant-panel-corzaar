@@ -93,24 +93,5 @@ public class Loginpage {
 	public boolean isloginsuccessfullyDisplayed() {
 		return utils.isDisplayed(Loginsuccessfully);
 	}
-
-//	public Loginpage doLogin(String Mobilenumber, String FullName, String otp) throws InterruptedException {
-//		utils.click(Signin);
-//		utils.click(merchantModule);
-//		utils.clear(MobileField);
-//		utils.sendKeys(MobileField, Mobilenumber);
-//		utils.sendKeys(NameField, FullName);
-//		//check OTP rate limit 
-////		long elapsed = System.currentTimeMillis()-lastOtpRequestTime;
-////		if(lastOtpRequestTime !=0 && elapsed <60000) {
-////			Thread.sleep(60000);
-////		}
-//		utils.click(SubmitButton);
-//		utils.sendKeys(otpField, otp);
-//		utils.click(OtpFieldSubmitButton);
-//
-//		return new Loginpage(driver);
-//
-//	}
-
+ //verify the entered name is correctly displayed in the input field
 }

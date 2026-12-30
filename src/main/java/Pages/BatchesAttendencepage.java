@@ -1,8 +1,12 @@
 package Pages;
 
+import java.util.List;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.ElementClickInterceptedException;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.testng.Assert;
 
 import Utilities.Elementutils;
 
@@ -39,7 +43,7 @@ public class BatchesAttendencepage {
 	private By Studentvertical = By.xpath("//div[@class='shrink-0 w-[460px] min-w-[460px] h-[150px] max-h-[150px] overflow-y-auto overflow-x-hidden']");
 	private By exportbutton = By.xpath("//*[text()='Export attendance']");
 	private By closeicon = By.xpath("//*[@fill='currentColor']");
-	private By commonerror=By.xpath("//p[contains(@class,'text-red')]");
+	private By commonerrors=By.xpath("//p[contains(@class,'text-red')]");
 	private By datefielderror = By.xpath("//p[contains(@class,'mt-1 text-xs')]");
 	private By linkerrormessage = By.xpath("//*[@class='text-red-600 mt-1 text-sm']");
 	
@@ -114,5 +118,77 @@ public class BatchesAttendencepage {
 	public void clickcloseicon() {
 		utils.click(closeicon);
 	}
+	//
+	public void validateAllerrors(){
+		List<WebElement> errors=driver.findElements(commonerrors);
+		for(WebElement error:errors) {
+		Assert.assertTrue(error.isDisplayed()) ;
+		System.out.println(error.getText());
+		}
+		//datefield error validation
+	Assert.assertTrue(driver.findElement(datefielderror).isDisplayed());
+	System.out.println(driver.findElement(datefielderror).getText());
+	//linkfield error validation
 	
+	Assert.assertTrue(driver.findElement(linkerrormessage).isDisplayed());
+	System.out.println(driver.findElement( linkerrormessage).getText());
+}
+	//selected dropdown option matches the expected option
+	
+	public void validateuiuxdropdown(String expectedoption) {
+		String actualOption = utils.getSelectedOption(coursedropdown);
+		Assert.assertEquals(actualOption,expectedoption);
+	}
+	public void validateweeklydropdown(String expectedoption) {
+		String actualOption = utils.getSelectedOption(weeklyfield);
+		Assert.assertEquals(actualOption,expectedoption);
+	}
+	public void validateAttendancedropdown(String expectedoption) {
+		String actualOption = utils.getSelectedOption(studentsdropdown);
+		System.out.println("Expected Option:"+expectedoption);
+		System.out.println("Actual Option:"+actualOption);
+		Assert.assertEquals(actualOption,expectedoption);
+	}
+	public void validateSessiondropdown(String expectedoption) {
+		String actualOption = utils.getSelectedOption(sessionDropdown);
+		Assert.assertEquals(actualOption,expectedoption);
+	}
+	//verify the entered name is correctly displayed in the input field
+	
+	 public void validatecoordinator(String expectedvalue) {
+		 String actualvalue = utils.getAttribute(coordinatorfield,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 }
+	 public void validateBatchname(String expectedvalue) {
+		 String actualvalue = utils.getAttribute(batchNamefield,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 } 
+	 public void validatestartdate(String expectedvalue) {
+		 String actualvalue = utils.getAttribute(startdate ,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 } 
+	 public void validateenddate (String expectedvalue) {
+		 String actualvalue = utils.getAttribute( enddate,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 } 
+	 public void validateseat(String expectedvalue) {
+		 String actualvalue = utils.getAttribute( seatcapacity,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 } 
+	 public void validatelink(String expectedvalue) {
+		 String actualvalue = utils.getAttribute( linkfield,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 } 
+	 public void validatesearchname(String expectedvalue) {
+		 String actualvalue = utils.getAttribute( namefield,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 } 
+	 public void validatefromdate(String expectedvalue) {
+		 String actualvalue = utils.getAttribute( fromdate,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 } 
+	 public void validateTodate(String expectedvalue) {
+		 String actualvalue = utils.getAttribute( Todate,"value");
+		 Assert.assertEquals(actualvalue,expectedvalue);
+	 } 
 }

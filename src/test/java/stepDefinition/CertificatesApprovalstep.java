@@ -28,39 +28,50 @@ public class CertificatesApprovalstep {
 
 	@Given("user click on pending approval link is should be displayed valid details")
 	public void user_click_on_pending_approval_link_is_should_be_displayed_valid_details() {
-//ca.clickpendingapprovallink();
+		//ca.clickpendingapprovallink();
 	}
 
 	@Given("user click on Template studio link is should be displayed valid details")
 	public void user_click_on_template_studio_link_is_should_be_displayed_valid_details() {
-//ca.clickTemplatestudiolink();
+		//ca.clickTemplatestudiolink();
 	}
 
 	@Given("user click the new template button")
 	public void user_click_the_new_template_button() {
-//ca.clicknewtemplatebutton();
+		//ca.clicknewtemplatebutton();
 	}
 
 	@Given("user enter the Template {string}")
 	public void user_enter_the_template(String Name) {
-//ca.EnterTemplatename(Name);
+		//ca.EnterTemplatename(Name);
+	}
+	@Given("verify the enter the template {string} display")
+	public void verify_the_enter_the_templatev_display(String string) {
+	    // Write code here that turns the phrase above into concrete actions
+	    throw new io.cucumber.java.PendingException();
 	}
 
 	@Given("user select the branding color")
 	public void user_select_the_branding_color() {
-//ca.clickaccentcolor();
+		//ca.clickaccentcolor();
 	}
 
 	@Given("user enter the signatory name {string}")
 	public void user_enter_the_signatory_name(String LearnerName) {
 		// ca.enterlearnername(LearnerName);
 	}
-
+	@Given("verify the signatory name {string} display")
+	public void verify_the_signatory_name_display(String LearnerName) {
+	     
+	}
 	@Given("user select the dropdown option {string}")
 	public void user_select_the_dropdown_option(String Coursename) {
-		// ca.selectcourse(Coursename);
+		  ca.selectcourse(Coursename);
 	}
-
+	@Given("verify the selected option {string} display")
+	public void verify_the_selected_option_display(String Coursename) {
+	     
+	}
 	@Given("user click the save template button and validate the {string}")
 	public void user_click_the_save_template_button_and_validate_the(String expectedResult) {
 		ca.clicksavebutton();
@@ -97,22 +108,34 @@ public class CertificatesApprovalstep {
 	public void user_enter_the(String Learname) {
 		ca.enterlearnername(Learname);
 	}
-
+	@Given("verify the enter the {string} display")
+	public void verify_the_enter_the_display(String Learname) {
+	     
+	}
 	@Given("user enter the learner id {string}")
 	public void user_enter_the_learner_id(String id) {
 		ca.enterlearnerid(id);
 	}
-
+	@Given("verify the learner id {string} display")
+	public void verify_the_learner_id_display(String id) {
+	     
+	}
 	@Given("user select the course name {string}")
 	public void user_select_the_course_name(String certificateCoursename) {
 		ca.selectcoursename(certificateCoursename);
 	}
-
+	@Given("verify the select course name {string} display")
+	public void verify_the_select_course_name_display(String certificateCoursename) {
+	    
+	}
 	@Given("user enter the complete {string} ")
 	public void user_enter_the_complete_and(String Date) {
 		ca.entercompleteddate(Date);
 	}
-
+	@Given("verify enter the complete {string} verify")
+	public void verify_enter_the_complete_verify(String Date) {
+	     
+	}
 	@Given("user click the submit approval button")
 	public void user_click_the_submit_approval_button() {
 		ca.clicksubmitbutton();

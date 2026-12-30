@@ -382,5 +382,10 @@ public class Elementutils {
 		}
 		return messages;
 				}
-	
+	//dropdown selectio
+	public String getSelectedOption(By locator) {
+		WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
+		Select select = new Select(element);
+		return select.getFirstSelectedOption().getText().trim();
+	}
 }

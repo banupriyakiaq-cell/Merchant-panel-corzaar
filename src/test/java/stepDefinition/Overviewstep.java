@@ -23,6 +23,7 @@ public class Overviewstep {
 
 	@When("user validate the sidebar expand and collapse")
 	public void user_validate_the_sidebar_expand_and_collapse() {
+		overviewpage.clicksidebar();
 		overviewpage.validatesidebarExpandCollapse();
 	}
 
@@ -38,8 +39,7 @@ public class Overviewstep {
 
 	@Then("validate the {string} displayed message correctly")
 	public void validate_the_displayed_message_correctly(String DateRange) {
-		String actual = overviewpage.getSelectedDateRange();
-		Assert.assertEquals("Data range selection failed", DateRange, actual);
+		 overviewpage.validatedaterange(DateRange);
 	}
 
 	@Then("user click the {string}  course dropdown")
@@ -49,8 +49,7 @@ public class Overviewstep {
 
 	@Then("Validate the course {string} displayed message correctly")
 	public void validate_the_course_displayed_message_correctly(String Course) {
-		String actual = overviewpage.getSelectedCourse();
-		Assert.assertEquals("course selection failed", Course, actual);
+		 overviewpage. validatecoursedropdoen(Course);
 	}
 
 	@Then("user click the {string}  batch dropdown")
@@ -60,8 +59,7 @@ public class Overviewstep {
 
 	@Then("Validate the  batch {string} displayed message correctly")
 	public void validate_the_batch_displayed_message_correctly(String Batch) {
-		String actual = overviewpage.getSelectedBatched();
-		Assert.assertEquals("Batch selection failed ", Batch, actual);
+		 overviewpage.validatebatchdropdown(Batch);
 
 	}
 
@@ -72,10 +70,31 @@ public class Overviewstep {
 
 	@Then("Validate the Status {string} displayed message correctly")
 	public void validate_the_status_displayed_message_correctly(String Status) {
-		String actual = overviewpage.getSelectedstatus() ;
-		Assert.assertEquals("entrollment selection failde",Status,actual);
+		  overviewpage. validateentrollmentdropdown(Status) ;
+		 
 	}
 
+ 
+	@Given("user click the Graphical icon previouse period")
+	public void user_click_the_graphical_icon_previouse_period() {
+		
+		overviewpage.clickpreviouseperiod();
+	}
+
+	@When("user click the day link")
+	public void user_click_the_day_link() {
+		overviewpage.clickdaylink();
+	}
+
+	@When("user click the week link")
+	public void user_click_the_week_link() {
+		overviewpage.clickweeklink();
+	}
+
+	@When("user click the month link")
+	public void user_click_the_month_link() {
+		overviewpage.clickmonthlink();
+	}
 	@When("user click the create promotion button")
 	public void user_click_the_create_promotion_button() {
 		overviewpage.clickcreatepromotionbutton();
@@ -85,5 +104,4 @@ public class Overviewstep {
 	public void user_click_batches_schedule() {
 		overviewpage.clickopenbatcheslink();
 	}
-
 }

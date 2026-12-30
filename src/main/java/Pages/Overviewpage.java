@@ -104,5 +104,23 @@ public class Overviewpage {
 	}
 	public void clickopenbatcheslink() {
 		utils.click(openbatchlink);
+		String actual = driver.getCurrentUrl();
+		Assert.assertTrue(actual.contains("batches"));
+	}
+	public void validatedaterange(String expectedoption) {
+		String actualOption = utils.getSelectedOption(daterangedropdown);
+		Assert.assertEquals(actualOption,expectedoption);
+	}
+	public void validatecoursedropdoen(String expectedoption) {
+		String actualOption = utils.getSelectedOption(coursedropdown);
+		Assert.assertEquals(actualOption,expectedoption);
+	}
+	public void validatebatchdropdown(String expectedoption) {
+		String actualOption = utils. getSelectedOption( allbatchesdropdown );
+		Assert.assertEquals(actualOption,expectedoption);
+	}
+	public void validateentrollmentdropdown(String expectedoption) {
+		String actualOption = utils. getSelectedOption(entollementdropdown);
+		Assert.assertEquals(actualOption,expectedoption);
 	}
 }
